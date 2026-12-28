@@ -23,12 +23,12 @@ jobs:
           ref: main
 
       - name: Generate Most Used Languages
-        run: |
-          curl --fail --retry 3 --location \
-            "https://github-readme-stats.vercel.app/api/top-langs/?username=Heetjain14&layout=donut-vertical&theme=tokyonight&hide_border=true&langs_count=10" \
-            -o top-langs.svg
-
-          grep -q "<svg" top-langs.svg
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: top-langs
+          options: username=Heetjain14&layout=donut-vertical&theme=tokyonight&hide_border=true&langs_count=10
+          path: top-langs.svg
+          token: ${{ secrets.METRICS_TOKEN }}
 
       - name: Commit generated statistics
         run: |
