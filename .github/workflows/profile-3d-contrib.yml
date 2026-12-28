@@ -3,14 +3,13 @@ name: 3D Contribution Calendar
 on:
   schedule:
     - cron: "0 19 * * *"
-
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: profile-metrics
+  group: profile-main
   cancel-in-progress: false
 
 jobs:
@@ -18,18 +17,18 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout output branch
+      - name: Checkout main branch
         uses: actions/checkout@v4
         with:
-          ref: output
+          ref: main
 
-      - name: Generate 3D contribution calendar
+      - name: Generate 3D Contribution Calendar
         uses: yoshi389111/github-profile-3d-contrib@0.7.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
-      - name: Commit generated calendar
+      - name: Commit and push generated files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -39,7 +38,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
-            git commit -m "Update 3D Contribution Calendar"
-            git pull --rebase origin output
-            git push origin HEAD:output
+            git commit -m "generated"
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
