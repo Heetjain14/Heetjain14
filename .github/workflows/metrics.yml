@@ -1,53 +1,38 @@
-name: Metrics
+name: Most Used Languages
 
 on:
   schedule:
     - cron: "30 18 * * *"
-
   workflow_dispatch:
 
 permissions:
   contents: write
 
-concurrency:
-  group: profile-metrics
-  cancel-in-progress: false
-
 jobs:
-  github-metrics:
+  languages:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate GitHub Metrics
+      - name: Generate Most Used Languages
         uses: lowlighter/metrics@v3.34
-
         with:
           token: ${{ secrets.METRICS_TOKEN }}
-
           user: ${{ github.repository_owner }}
-          filename: metrics.svg
-          template: classic
 
-          base: header, activity, community, repositories
+          filename: top-langs.svg
+          template: classic
+          base: ""
+
           config_timezone: Asia/Kolkata
           config_display: large
 
-          # Language statistics
           plugin_languages: yes
           plugin_languages_limit: 8
-          plugin_languages_details: bytes-size, percentage
           plugin_languages_colors: github
           plugin_languages_sections: most-used
+          plugin_languages_details: percentage
 
-          # Contribution calendar
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-
-          # No achievements
-          plugin_achievements: no
-
-          # Publish to output branch
           output_action: commit
-          committer_branch: output
+          committer_branch: main
           committer_token: ${{ secrets.GITHUB_TOKEN }}
-          committer_message: "Update GitHub Metrics"
+          committer_message: "Update Most Used Languages"
