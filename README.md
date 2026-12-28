@@ -1,45 +1,61 @@
-<h1 align="center">Hi 👋, I'm Heet Jain</h1>
+<div align="center">
 
-<h3 align="center">
-Aspiring Data Scientist | Machine Learning Engineer | AI Visionary | EXTC Engineer
-</h3>
+# Heet Jain
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,tensorflow,cpp,git,github,vscode,mysql" />
-</p>
+<a href="https://github.com/Heetjain14"><img src="https://readme-typing-svg.demolab.com/?lines=AI+%26+FinTech;Machine+Learning+%26+Deep+Learning;Generative+AI+%26+Agentic+AI;Building+Intelligent+Systems&font=Fira+Code&center=true&width=520&height=45&color=58A6FF&vCenter=true&size=22&pause=1000"/></a>
+
+<a href="https://www.linkedin.com/in/heet-jain-4982323b6"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28"/></a>
+<a href="https://medium.com/@jainheet1401"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" height="28"/></a>
+<a href="https://www.instagram.com/heet.jainn_?fqnt=MXhlYWF5cmtqNnV0NQ%3D%3D&utm_source=qr"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="28"/></a>
+<a href="mailto:jainheet1401@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="28"/></a>
+
+</div>
+
+> *Ever tried. Ever failed. No matter. Try again. Fail again. Fail better. — Samuel Beckett*
+
+I'm an engineering undergraduate interested in Artificial Intelligence, FinTech, and building intelligent systems. I enjoy understanding how things work, experimenting with new ideas, and applying what I learn to real-world problems.
+
+I'm particularly interested in how AI can be applied to finance, from identifying fraud patterns to improving decision-making. Beyond finance, my interests extend to Machine Learning, Deep Learning, Generative AI, and Agentic AI.
+
+I enjoy both the research and engineering sides of AI — understanding why something works, figuring out why it fails, and finding ways to make it better. Most of my learning comes from building projects, reading research papers, experimenting with different approaches, and writing about what I discover along the way.
+
+There's still a lot I want to learn, and that's what makes this field exciting to me.
+
+- 🎓 B.Tech Electronics and Telecommunication Engineering, VIT Mumbai
+- 🔬 Focus: Developing adaptive financial intelligence systems, evolving fraud detection architectures, autonomous financial agents, and context-aware AI systems for reliable decision-making in dynamic financial environments.
+- 💻 Technical Core Member at Google Developer Groups, VIT Mumbai
+- 📫 Open to AI/ML, FinTech, and research internships: [jainheet1401@gmail.com](mailto:jainheet1401@gmial.com)
+
+---
+
+## 🔬 Selected Research
+
+| Project | What it is | Result |
+|---|---|---|
+| **[FraudShift](https://github.com/Heetjain14/FraudShift)** |A research-driven investigation into the reliability of financial fraud detection models under evolving fraud patterns, distribution shifts, and concept drift. Examines how machine learning systems can maintain predictive reliability, adapt to changing transaction behaviour, and generalize beyond their original training distributions in dynamic financial environments. | Engineering implementation completed. Research and experimental evaluation in progress |
 
 ---
 
-## 🧠 About Me
+## 🛠 Stack
 
-I'm an aspiring **Data Scientist and Machine Learning Engineer** driven by the idea of transforming data into meaningful insights and intelligent solutions.
-
-With a background in **EXTC (Electronics & Telecommunication Engineering)**, I have built strong foundations in **Python, C++, Machine Learning, and Data Analysis**, and I enjoy creating intelligent systems that solve real-world problems using **AI and data-driven approaches**.
-
-I am passionate about **research, optimization, strategy, and innovation**, and I love exploring how **Artificial Intelligence improves decision-making, automation, and real-world processes**.
-
+<img src="https://skillicons.dev/icons?i=py,cpp,c,java,pytorch,tensorflow,sklearn,numpy,pandas,opencv,mysql,sqlite,fastapi,docker,git,github,linux,matlab&theme=dark"/>
 
 ---
 
-## 🌐 Connect With Me
- [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heet-jain-4982323b6?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@jainheet1401) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jainheet1401@gmail.com) 
+## 📅 3D Contribution Calendar
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Heetjain14&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Heetjain14&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Heetjain14&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Heetjain14&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Heetjain14&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<img src="https://raw.githubusercontent.com/Heetjain14/Heetjain14/output/profile-3d-contrib/profile-night-view.svg"/>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Heetjain14&icon=1&color=3)](https://visitcount.itsvg.in)
 
+## 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=Heetjain14&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true)
+![](https://streak-stats.demolab.com/?user=Heetjain14&theme=tokyonight&hide_border=true)
+<img src="https://raw.githubusercontent.com/Heetjain14/Heetjain14/output/metrics.svg"/>
+
+---
+
+## ⚙️ Also builds
+
+Alongside research, I build end-to-end intelligent systems: [MULENET](https://github.com/Heetjain14/MuleNet), an AI-driven financial intelligence project focused on detecting money mule networks and suspicious transaction relationships (under active development); [FraudShift](https://github.com/Heetjain14/FraudShift), a drift-aware financial fraud detection project investigating model robustness and adaptability in evolving financial environments; and [Urban Digital Twin](https://github.com/Heetjain14/urban-digital-twin), an AI-powered urban simulation platform integrating agent-based modelling, predictive analytics, reinforcement learning, and real-time geospatial visualization.
