@@ -48,12 +48,13 @@ There's still a lot I want to learn, and that's what makes this field exciting t
 
 ---
 ## 📊 GitHub Stats
+## 📊 GitHub Stats
 
 ![](https://github-readme-stats.vercel.app/api?username=Heetjain14&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true)
 
 ![](https://streak-stats.demolab.com/?user=Heetjain14&theme=tokyonight&hide_border=true)
 
-<img src="https://raw.githubusercontent.com/Heetjain14/Heetjain14/main/profile-3d-contrib/profile-night-view.svg"/>
+<img src="./top-langs.svg"/>
 ---
 
 ## ⚙️ Also builds
