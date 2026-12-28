@@ -53,8 +53,7 @@ There's still a lot I want to learn, and that's what makes this field exciting t
 
 ![](https://streak-stats.demolab.com/?user=Heetjain14&theme=tokyonight&hide_border=true)
 
-<img src="https://raw.githubusercontent.com/Heetjain14/Heetjain14/main/top-langs.svg"/>
-
+<img src="https://raw.githubusercontent.com/Heetjain14/Heetjain14/main/profile-3d-contrib/profile-night-view.svg"/>
 ---
 
 ## ⚙️ Also builds
